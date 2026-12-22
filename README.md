@@ -2,7 +2,7 @@
 
 > Tic-Tac-Toe Optimal Play Explorer — 纯静态 HTML 的交互式井字棋最优策略可视化应用。
 
-**🌐 在线体验：[https://tic-tac-toe.leidun.pp.ua](https://tic-tac-toe.leidun.pp.ua)**
+**🌐 在线体验：[https://tic-tac-toe.houman.top](https://tic-tac-toe.houman.top)**
 
 ## 概述
 
@@ -94,7 +94,7 @@ python3 -m http.server 8000
 
 > An interactive tic-tac-toe optimal strategy visualization app built as a single static HTML file.
 
-**🌐 Live Demo: [https://tic-tac-toe.leidun.pp.ua](https://tic-tac-toe.leidun.pp.ua)**
+**🌐 Live Demo: [https://tic-tac-toe.houman.top](https://tic-tac-toe.houman.top)**
 
 ## Overview
 
